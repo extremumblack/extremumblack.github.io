@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://extremumblack.com/sitemap.xml
+Sitemap: https://extremumblack.github.io/sitemap.xml
