@@ -1,0 +1,20 @@
+{
+  "name": "Экстремум чёрного — роман",
+  "short_name": "Экстремум",
+  "description": "Авторский сайт Артема Маркова: роман «Экстремум чёрного», главы, дополнения.",
+  "start_url": "/",
+  "background_color": "#f7f4ee",
+  "theme_color": "#f7f4ee",
+  "icons": [
+    {
+      "src": "/assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/assets/img/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
