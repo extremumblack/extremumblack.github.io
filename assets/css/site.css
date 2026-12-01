@@ -910,14 +910,6 @@ img { max-width: 100%; display: block; }
   line-height: 1.08;
   margin: 0 0 14px;
 }
-.gallery-intro__lead {
-  max-width: 720px;
-  margin: 0;
-  color: var(--muted);
-  font-family: var(--font-read);
-  font-size: 1.05rem;
-  line-height: 1.7;
-}
 .section--gallery { border-top: 0; padding-top: 28px; }
 .gallery-grid {
   column-count: 4;
