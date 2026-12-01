@@ -93,8 +93,16 @@
     document.documentElement.classList.add('is-lightbox-open');
   }
 
+  function cleanup() {
+    document.documentElement.classList.remove('is-lightbox-open');
+    image.removeAttribute('src');
+  }
+
   function close() {
-    dialog.close();
+    if (dialog.open) {
+      dialog.close();
+    }
+    cleanup();
   }
 
   items.forEach(function (item, index) {
@@ -117,16 +125,26 @@
     }
   });
 
-  dialog.addEventListener('close', function () {
-    document.documentElement.classList.remove('is-lightbox-open');
-    image.removeAttribute('src');
-  });
+  dialog.addEventListener('close', cleanup);
+
+  /* The close event can be skipped by some embedders; the attribute
+     observer keeps the page scrollable no matter how the dialog closes. */
+  if (typeof MutationObserver === 'function') {
+    new MutationObserver(function () {
+      if (!dialog.open) {
+        cleanup();
+      }
+    }).observe(dialog, { attributes: true, attributeFilter: ['open'] });
+  }
 
   document.addEventListener('keydown', function (event) {
     if (!dialog.open) {
       return;
     }
-    if (event.key === 'ArrowLeft') {
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      close();
+    } else if (event.key === 'ArrowLeft') {
       event.preventDefault();
       show(current - 1);
     } else if (event.key === 'ArrowRight') {
