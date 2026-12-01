@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://extremumblack.com/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/"/>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -13,7 +13,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/"/>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -21,7 +21,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/books/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/books/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/books/"/>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -29,7 +29,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/books/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/books/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/books/"/>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -37,7 +37,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/books/extremum-black/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/books/extremum-black/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/books/extremum-black/"/>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -45,15 +45,131 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/books/extremum-black/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/books/extremum-black/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/books/extremum-black/"/>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://extremumblack.com/gallery/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/gallery/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/gallery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/gallery/"/>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_1.jpg</image:loc>
+      <image:title>След на колонне</image:title>
+      <image:caption>Офис, где всё началось: белая колонна, вечерний свет и красный след у пола.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_2.jpg</image:loc>
+      <image:title>Точка под водой</image:title>
+      <image:caption>Точка висит в воде, одинаково далёкая от поверхности и от дна.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_3.jpg</image:loc>
+      <image:title>Поле и две птицы</image:title>
+      <image:caption>Человек в пшенице, две птицы и небо, в котором можно не заметить лишнее.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_4.jpg</image:loc>
+      <image:title>Офис после смены</image:title>
+      <image:caption>Пустые столы, выключенные экраны и колонна, которую обходят стороной.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_5.jpg</image:loc>
+      <image:title>Точка над полем</image:title>
+      <image:caption>Сфера висит над пшеницей так низко, что её должна видеть вся улица. Видит один.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_6.jpg</image:loc>
+      <image:title>Затмение без солнца</image:title>
+      <image:caption>Небо светится вокруг тёмного круга, и это не затмение.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_7.jpg</image:loc>
+      <image:title>Точка на закате</image:title>
+      <image:caption>Одна точка на всё небо. Её проще принять за дефект зрения.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_8.jpg</image:loc>
+      <image:title>Точка в ясном небе</image:title>
+      <image:caption>Ясный день, синее небо и точка, которую не хочется замечать.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_9.jpg</image:loc>
+      <image:title>Точка над хребтом</image:title>
+      <image:caption>Высота, на которой воздух кончается, а точка остаётся.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_10.jpg</image:loc>
+      <image:title>Точка над облаками</image:title>
+      <image:caption>Облака идут ниже точки. Точка не двигается.</image:caption>
+    </image:image>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://extremumblack.com/en/gallery/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/gallery/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/gallery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/gallery/"/>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_1.jpg</image:loc>
+      <image:title>The Mark on the Column</image:title>
+      <image:caption>The office where it began: a white column, evening light and a red mark on the floor.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_2.jpg</image:loc>
+      <image:title>The Point Under Water</image:title>
+      <image:caption>The point hangs in the water, equally distant from the surface and the floor.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_3.jpg</image:loc>
+      <image:title>Field and Two Birds</image:title>
+      <image:caption>A person in the wheat, two birds, and a sky where something extra is easy to miss.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_4.jpg</image:loc>
+      <image:title>The Office After Hours</image:title>
+      <image:caption>Empty desks, dark screens and a column everyone walks around.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_5.jpg</image:loc>
+      <image:title>The Point Above the Field</image:title>
+      <image:caption>The sphere hangs so low above the wheat that the whole street should see it. One man does.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_6.jpg</image:loc>
+      <image:title>An Eclipse Without a Sun</image:title>
+      <image:caption>The sky glows around a dark circle, and it is not an eclipse.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_7.jpg</image:loc>
+      <image:title>The Point at Dusk</image:title>
+      <image:caption>One point in the whole sky. It is easier to take it for a flaw in your eyes.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_8.jpg</image:loc>
+      <image:title>The Point in a Clear Sky</image:title>
+      <image:caption>A clear day, a blue sky and a point you would rather not notice.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_9.jpg</image:loc>
+      <image:title>The Point Above the Ridge</image:title>
+      <image:caption>An altitude where the air runs out and the point remains.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_10.jpg</image:loc>
+      <image:title>The Point Above the Clouds</image:title>
+      <image:caption>The clouds pass below the point. The point does not move.</image:caption>
+    </image:image>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://extremumblack.com/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/privacy/"/>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
@@ -61,14 +177,14 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/privacy/"/>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://extremumblack.com/books/extremum-black/read/1/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/books/extremum-black/read/1/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/books/extremum-black/read/1/"/>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>1.0</priority>
   </url>
 </urlset>
