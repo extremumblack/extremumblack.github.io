@@ -10,6 +10,7 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/lora-400-normal-45.woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css">
   <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/gallery.css">
   <link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48 96x96 120x120 144x144 192x192 256x256">
   <link rel="icon" href="/assets/img/favicon-48.png" type="image/png" sizes="48x48">
   <link rel="icon" href="/assets/img/favicon-96.png" type="image/png" sizes="96x96">
@@ -77,7 +78,6 @@
         <span>/</span>
         <span>Галерея</span>
       </nav>
-      <div class="gallery-intro__eyebrow">образы книги</div>
       <h1 class="gallery-intro__title">Мир «Экстремума чёрного»</h1>
       <p class="gallery-intro__lead">Визуальные образы романа: точка, океан, поле, горы и офис, где всё началось. Иллюстрации не пересказывают сюжет — они показывают то, что видит свидетель.</p>
     </div>
@@ -85,115 +85,50 @@
 
   <section class="section section--gallery">
     <div class="container">
-      <div class="gallery-grid">
-        <figure class="gallery-card">
-          <a class="gallery-card__media" href="/assets/img/wallpapers/extremumblack_wallpaper_1.jpg" title="Открыть изображение в полном размере">
-            <img src="/assets/img/wallpapers/extremumblack_wallpaper_1_thumb.jpg" alt="Офис с белой колонной, у основания которой остался красный след на полу" width="720" height="720" loading="lazy" decoding="async">
-          </a>
-          <figcaption class="gallery-card__body">
-            <span class="gallery-card__num">1</span>
-            <span class="gallery-card__title">След на колонне</span>
-            <span class="gallery-card__text">Офис, где всё началось: белая колонна, вечерний свет и красный след у пола.</span>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a class="gallery-card__media" href="/assets/img/wallpapers/extremumblack_wallpaper_2.jpg" title="Открыть изображение в полном размере">
-            <img src="/assets/img/wallpapers/extremumblack_wallpaper_2_thumb.jpg" alt="Чёрная точка в толще синей воды между светлой поверхностью и дном океана" width="720" height="720" loading="lazy" decoding="async">
-          </a>
-          <figcaption class="gallery-card__body">
-            <span class="gallery-card__num">2</span>
-            <span class="gallery-card__title">Точка под водой</span>
-            <span class="gallery-card__text">Точка висит в воде, одинаково далёкая от поверхности и от дна.</span>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a class="gallery-card__media" href="/assets/img/wallpapers/extremumblack_wallpaper_3.jpg" title="Открыть изображение в полном размере">
-            <img src="/assets/img/wallpapers/extremumblack_wallpaper_3_thumb.jpg" alt="Человек в золотом пшеничном поле на закате и две птицы в небе" width="720" height="720" loading="lazy" decoding="async">
-          </a>
-          <figcaption class="gallery-card__body">
-            <span class="gallery-card__num">3</span>
-            <span class="gallery-card__title">Поле и две птицы</span>
-            <span class="gallery-card__text">Человек в пшенице, две птицы и небо, в котором можно не заметить лишнее.</span>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a class="gallery-card__media" href="/assets/img/wallpapers/extremumblack_wallpaper_4.jpg" title="Открыть изображение в полном размере">
-            <img src="/assets/img/wallpapers/extremumblack_wallpaper_4_thumb.jpg" alt="Пустой офис с длинными столами и колонной в луче вечернего света" width="720" height="720" loading="lazy" decoding="async">
-          </a>
-          <figcaption class="gallery-card__body">
-            <span class="gallery-card__num">4</span>
-            <span class="gallery-card__title">Офис после смены</span>
-            <span class="gallery-card__text">Пустые столы, выключенные экраны и колонна, которую обходят стороной.</span>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a class="gallery-card__media" href="/assets/img/wallpapers/extremumblack_wallpaper_5.jpg" title="Открыть изображение в полном размере">
-            <img src="/assets/img/wallpapers/extremumblack_wallpaper_5_thumb.jpg" alt="Чёрная сфера над жёлтым пшеничным полем под бледным небом" width="720" height="720" loading="lazy" decoding="async">
-          </a>
-          <figcaption class="gallery-card__body">
-            <span class="gallery-card__num">5</span>
-            <span class="gallery-card__title">Точка над полем</span>
-            <span class="gallery-card__text">Сфера висит над пшеницей так низко, что её должна видеть вся улица. Видит один.</span>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a class="gallery-card__media" href="/assets/img/wallpapers/extremumblack_wallpaper_6.jpg" title="Открыть изображение в полном размере">
-            <img src="/assets/img/wallpapers/extremumblack_wallpaper_6_thumb.jpg" alt="Тёмный круг в светлых облаках, похожий на затмение без солнца" width="720" height="411" loading="lazy" decoding="async">
-          </a>
-          <figcaption class="gallery-card__body">
-            <span class="gallery-card__num">6</span>
-            <span class="gallery-card__title">Затмение без солнца</span>
-            <span class="gallery-card__text">Небо светится вокруг тёмного круга, и это не затмение.</span>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a class="gallery-card__media" href="/assets/img/wallpapers/extremumblack_wallpaper_7.jpg" title="Открыть изображение в полном размере">
-            <img src="/assets/img/wallpapers/extremumblack_wallpaper_7_thumb.jpg" alt="Маленькая чёрная точка в фиолетовом закатном небе над полосой зари" width="720" height="720" loading="lazy" decoding="async">
-          </a>
-          <figcaption class="gallery-card__body">
-            <span class="gallery-card__num">7</span>
-            <span class="gallery-card__title">Точка на закате</span>
-            <span class="gallery-card__text">Одна точка на всё небо. Её проще принять за дефект зрения.</span>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a class="gallery-card__media" href="/assets/img/wallpapers/extremumblack_wallpaper_8.jpg" title="Открыть изображение в полном размере">
-            <img src="/assets/img/wallpapers/extremumblack_wallpaper_8_thumb.jpg" alt="Почти незаметная чёрная точка в ясном синем небе с редкими облаками" width="720" height="720" loading="lazy" decoding="async">
-          </a>
-          <figcaption class="gallery-card__body">
-            <span class="gallery-card__num">8</span>
-            <span class="gallery-card__title">Точка в ясном небе</span>
-            <span class="gallery-card__text">Ясный день, синее небо и точка, которую не хочется замечать.</span>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a class="gallery-card__media" href="/assets/img/wallpapers/extremumblack_wallpaper_9.jpg" title="Открыть изображение в полном размере">
-            <img src="/assets/img/wallpapers/extremumblack_wallpaper_9_thumb.jpg" alt="Снежные горные вершины и чёрный шар высоко в синем небе" width="720" height="720" loading="lazy" decoding="async">
-          </a>
-          <figcaption class="gallery-card__body">
-            <span class="gallery-card__num">9</span>
-            <span class="gallery-card__title">Точка над хребтом</span>
-            <span class="gallery-card__text">Высота, на которой воздух кончается, а точка остаётся.</span>
-          </figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <a class="gallery-card__media" href="/assets/img/wallpapers/extremumblack_wallpaper_10.jpg" title="Открыть изображение в полном размере">
-            <img src="/assets/img/wallpapers/extremumblack_wallpaper_10_thumb.jpg" alt="Горная гряда под низкими облаками и чёрная точка в центре неба" width="720" height="720" loading="lazy" decoding="async">
-          </a>
-          <figcaption class="gallery-card__body">
-            <span class="gallery-card__num">10</span>
-            <span class="gallery-card__title">Точка над облаками</span>
-            <span class="gallery-card__text">Облака идут ниже точки. Точка не двигается.</span>
-          </figcaption>
-        </figure>
-      </div>
-
-      <div class="gallery-actions">
-        <a class="btn btn--primary" href="/books/extremum-black/">К книге</a>
-        <a class="btn btn--ghost" href="/">Главная</a>
+      <div class="gallery-grid" data-gallery>
+        <a class="gallery-item" href="/assets/img/wallpapers/extremumblack_wallpaper_1.jpg">
+          <img src="/assets/img/wallpapers/extremumblack_wallpaper_1_thumb.jpg" alt="Офис с белой колонной, у основания которой остался красный след на полу" width="720" height="720" loading="lazy" decoding="async">
+        </a>
+        <a class="gallery-item" href="/assets/img/wallpapers/extremumblack_wallpaper_2.jpg">
+          <img src="/assets/img/wallpapers/extremumblack_wallpaper_2_thumb.jpg" alt="Чёрная точка в толще синей воды между светлой поверхностью и дном океана" width="720" height="720" loading="lazy" decoding="async">
+        </a>
+        <a class="gallery-item" href="/assets/img/wallpapers/extremumblack_wallpaper_3.jpg">
+          <img src="/assets/img/wallpapers/extremumblack_wallpaper_3_thumb.jpg" alt="Человек в золотом пшеничном поле на закате и две птицы в небе" width="720" height="720" loading="lazy" decoding="async">
+        </a>
+        <a class="gallery-item" href="/assets/img/wallpapers/extremumblack_wallpaper_4.jpg">
+          <img src="/assets/img/wallpapers/extremumblack_wallpaper_4_thumb.jpg" alt="Пустой офис с длинными столами и колонной в луче вечернего света" width="720" height="720" loading="lazy" decoding="async">
+        </a>
+        <a class="gallery-item" href="/assets/img/wallpapers/extremumblack_wallpaper_5.jpg">
+          <img src="/assets/img/wallpapers/extremumblack_wallpaper_5_thumb.jpg" alt="Чёрная сфера над жёлтым пшеничным полем под бледным небом" width="720" height="720" loading="lazy" decoding="async">
+        </a>
+        <a class="gallery-item" href="/assets/img/wallpapers/extremumblack_wallpaper_6.jpg">
+          <img src="/assets/img/wallpapers/extremumblack_wallpaper_6_thumb.jpg" alt="Тёмный круг в светлых облаках, похожий на затмение без солнца" width="720" height="411" loading="lazy" decoding="async">
+        </a>
+        <a class="gallery-item" href="/assets/img/wallpapers/extremumblack_wallpaper_7.jpg">
+          <img src="/assets/img/wallpapers/extremumblack_wallpaper_7_thumb.jpg" alt="Маленькая чёрная точка в фиолетовом закатном небе над полосой зари" width="720" height="720" loading="lazy" decoding="async">
+        </a>
+        <a class="gallery-item" href="/assets/img/wallpapers/extremumblack_wallpaper_8.jpg">
+          <img src="/assets/img/wallpapers/extremumblack_wallpaper_8_thumb.jpg" alt="Почти незаметная чёрная точка в ясном синем небе с редкими облаками" width="720" height="720" loading="lazy" decoding="async">
+        </a>
+        <a class="gallery-item" href="/assets/img/wallpapers/extremumblack_wallpaper_9.jpg">
+          <img src="/assets/img/wallpapers/extremumblack_wallpaper_9_thumb.jpg" alt="Снежные горные вершины и чёрный шар высоко в синем небе" width="720" height="720" loading="lazy" decoding="async">
+        </a>
+        <a class="gallery-item" href="/assets/img/wallpapers/extremumblack_wallpaper_10.jpg">
+          <img src="/assets/img/wallpapers/extremumblack_wallpaper_10_thumb.jpg" alt="Горная гряда под низкими облаками и чёрная точка в центре неба" width="720" height="720" loading="lazy" decoding="async">
+        </a>
       </div>
     </div>
   </section>
+
+  <dialog class="lightbox" id="gallery-lightbox" aria-label="Галерея">
+    <button class="lightbox__close" type="button" data-lightbox-close aria-label="Закрыть">×</button>
+    <div class="lightbox__stage">
+      <button class="lightbox__nav lightbox__nav--prev" type="button" data-lightbox-prev aria-label="Предыдущее изображение">‹</button>
+      <img class="lightbox__image" alt="">
+      <button class="lightbox__nav lightbox__nav--next" type="button" data-lightbox-next aria-label="Следующее изображение">›</button>
+    </div>
+    <div class="lightbox__thumbs"></div>
+  </dialog>
 </main>
 
 <footer class="site-footer no-print">
@@ -218,5 +153,6 @@
   </noscript>
 </footer>
 <script src="/assets/js/site.js"></script>
+<script src="/assets/js/gallery.js"></script>
 </body>
 </html>
