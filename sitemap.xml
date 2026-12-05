@@ -5,7 +5,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -13,7 +13,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -21,7 +21,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/books/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/books/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/books/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -29,7 +29,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/books/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/books/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/books/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -37,7 +37,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/books/extremum-black/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/books/extremum-black/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/books/extremum-black/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -45,7 +45,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/books/extremum-black/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/books/extremum-black/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/books/extremum-black/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -53,11 +53,6 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/gallery/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/gallery/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/gallery/"/>
-    <image:image>
-      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_1.jpg</image:loc>
-      <image:title>След на колонне</image:title>
-      <image:caption>Офис, где всё началось: белая колонна, вечерний свет и красный след у пола.</image:caption>
-    </image:image>
     <image:image>
       <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_2.jpg</image:loc>
       <image:title>Точка под водой</image:title>
@@ -103,7 +98,22 @@
       <image:title>Точка над облаками</image:title>
       <image:caption>Облака идут ниже точки. Точка не двигается.</image:caption>
     </image:image>
-    <lastmod>2026-12-01</lastmod>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/chapters/chapter-1.jpg</image:loc>
+      <image:title>След на колонне</image:title>
+      <image:caption>Офис веб-студии: белая колонна среди рабочих столов, у её основания на полу кровь</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/chapters/chapter-2.jpg</image:loc>
+      <image:title>Рубашка на стуле</image:title>
+      <image:caption>Тёмная комната: стол с ноутбуком, лампа, книжный шкаф и белая рубашка с бурыми пятнами на спинке стула</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/chapters/chapter-3.jpg</image:loc>
+      <image:title>Дно</image:title>
+      <image:caption>Огромная круглая воронка в рыжей земле, обрывы со снегом и лес по краю</image:caption>
+    </image:image>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -111,11 +121,6 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/gallery/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/gallery/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/gallery/"/>
-    <image:image>
-      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_1.jpg</image:loc>
-      <image:title>The Mark on the Column</image:title>
-      <image:caption>The office where it began: a white column, evening light and a red mark on the floor.</image:caption>
-    </image:image>
     <image:image>
       <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_2.jpg</image:loc>
       <image:title>The Point Under Water</image:title>
@@ -161,7 +166,22 @@
       <image:title>The Point Above the Clouds</image:title>
       <image:caption>The clouds pass below the point. The point does not move.</image:caption>
     </image:image>
-    <lastmod>2026-12-01</lastmod>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/chapters/chapter-1.jpg</image:loc>
+      <image:title>The Mark on the Column</image:title>
+      <image:caption>A web studio office: a white column among desks, blood on the floor at its base</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/chapters/chapter-2.jpg</image:loc>
+      <image:title>The Shirt on the Chair</image:title>
+      <image:caption>A dark room: a desk with a laptop, a lamp, a bookshelf and a white shirt with brown stains on the chair back</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/chapters/chapter-3.jpg</image:loc>
+      <image:title>The Lakebed</image:title>
+      <image:caption>A huge round crater in red-brown earth, snowy ledges and forest along the rim</image:caption>
+    </image:image>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -169,7 +189,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/privacy/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
@@ -177,14 +197,28 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/privacy/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://extremumblack.com/books/extremum-black/read/1/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/books/extremum-black/read/1/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/books/extremum-black/read/1/"/>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://extremumblack.com/books/extremum-black/read/2/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/books/extremum-black/read/2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/books/extremum-black/read/2/"/>
+    <lastmod>2026-12-05</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://extremumblack.com/books/extremum-black/read/3/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/books/extremum-black/read/3/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/books/extremum-black/read/3/"/>
+    <lastmod>2026-12-05</lastmod>
     <priority>1.0</priority>
   </url>
 </urlset>

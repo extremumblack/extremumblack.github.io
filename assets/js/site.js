@@ -215,6 +215,127 @@
       });
   }
 
+  // Hide the header while scrolling down, show it on the way up
+  var header = document.querySelector('[data-header]');
+  if (header) {
+    var lastY = window.scrollY;
+    var headerTick = false;
+
+    var syncHeader = function () {
+      var y = window.scrollY;
+      var goingDown = y > lastY;
+
+      if (y < 140) {
+        header.classList.remove('site-header--hidden');
+      } else if (goingDown) {
+        header.classList.add('site-header--hidden');
+      } else {
+        header.classList.remove('site-header--hidden');
+      }
+
+      lastY = y;
+      headerTick = false;
+    };
+
+    window.addEventListener('scroll', function () {
+      if (headerTick) return;
+      headerTick = true;
+      window.requestAnimationFrame(syncHeader);
+    }, { passive: true });
+
+    header.addEventListener('focusin', function () {
+      header.classList.remove('site-header--hidden');
+    });
+  }
+
+  // Scroll to the top or to the end of the page
+  var scrollNav = document.querySelector('[data-scroll-nav]');
+  if (scrollNav) {
+    var scrollTopBtn = scrollNav.querySelector('[data-scroll="top"]');
+    var scrollBottomBtn = scrollNav.querySelector('[data-scroll="bottom"]');
+    var scrollBehavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+
+    var syncScrollNav = function () {
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      var y = window.scrollY;
+
+      if (max < 240) {
+        scrollNav.hidden = true;
+        return;
+      }
+
+      scrollNav.hidden = false;
+      if (scrollTopBtn) scrollTopBtn.hidden = y < 160;
+      if (scrollBottomBtn) scrollBottomBtn.hidden = y > max - 160;
+    };
+
+    window.addEventListener('scroll', syncScrollNav, { passive: true });
+    window.addEventListener('resize', syncScrollNav);
+    syncScrollNav();
+
+    if (scrollTopBtn) {
+      scrollTopBtn.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: scrollBehavior });
+      });
+    }
+    if (scrollBottomBtn) {
+      scrollBottomBtn.addEventListener('click', function () {
+        window.scrollTo({ top: document.documentElement.scrollHeight, behavior: scrollBehavior });
+      });
+    }
+  }
+
+  // Table of contents dialog
+  var tocDialog = document.getElementById('toc-dialog');
+  if (tocDialog && typeof tocDialog.showModal === 'function') {
+    document.querySelectorAll('[data-toc-open]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        tocDialog.showModal();
+      });
+    });
+
+    var tocClose = tocDialog.querySelector('[data-toc-close]');
+    if (tocClose) {
+      tocClose.addEventListener('click', function () {
+        tocDialog.close();
+      });
+    }
+
+    tocDialog.addEventListener('click', function (e) {
+      if (e.target === tocDialog) {
+        tocDialog.close();
+      }
+    });
+  }
+
+  // Arrow keys: previous / next chapter
+  var prevChapter = document.querySelector('[data-chapter-prev]');
+  var nextChapter = document.querySelector('[data-chapter-next]');
+
+  document.addEventListener('keydown', function (e) {
+    if (e.target.matches('input, textarea, select')) return;
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    if (document.querySelector('dialog[open]')) return;
+
+    if (e.key === 'ArrowLeft' && prevChapter) {
+      window.location.href = prevChapter.getAttribute('href');
+    } else if (e.key === 'ArrowRight' && nextChapter) {
+      window.location.href = nextChapter.getAttribute('href');
+    }
+  });
+
+  // Offline reading: register the service worker on HTTPS and localhost
+  var canUseSw = 'serviceWorker' in navigator && (
+    window.location.protocol === 'https:' ||
+    window.location.hostname === 'localhost' ||
+    window.location.hostname === '127.0.0.1'
+  );
+  if (canUseSw) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('/sw.js').catch(function () {});
+    });
+  }
+
   // Keyboard shortcuts: + / - font size, T cycle theme
   document.addEventListener('keydown', function (e) {
     if (e.target.matches('input, textarea, select')) return;
