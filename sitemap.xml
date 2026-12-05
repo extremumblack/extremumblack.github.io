@@ -204,6 +204,11 @@
     <loc>https://extremumblack.com/books/extremum-black/read/1/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/books/extremum-black/read/1/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/books/extremum-black/read/1/"/>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/chapters/chapter-1.jpg</image:loc>
+      <image:title>След на колонне</image:title>
+      <image:caption>Офис, где всё началось: белая колонна и красный след у пола.</image:caption>
+    </image:image>
     <lastmod>2026-12-04</lastmod>
     <priority>1.0</priority>
   </url>
@@ -211,6 +216,11 @@
     <loc>https://extremumblack.com/books/extremum-black/read/2/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/books/extremum-black/read/2/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/books/extremum-black/read/2/"/>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/chapters/chapter-2.jpg</image:loc>
+      <image:title>Рубашка на стуле</image:title>
+      <image:caption>Рубашка висит там же, где её оставили. Пятно за ночь не исчезло.</image:caption>
+    </image:image>
     <lastmod>2026-12-04</lastmod>
     <priority>1.0</priority>
   </url>
@@ -218,6 +228,11 @@
     <loc>https://extremumblack.com/books/extremum-black/read/3/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/books/extremum-black/read/3/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/books/extremum-black/read/3/"/>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/chapters/chapter-3.jpg</image:loc>
+      <image:title>Дно</image:title>
+      <image:caption>Вода ушла, и стало видно, сколько под ней было пустого места.</image:caption>
+    </image:image>
     <lastmod>2026-12-03</lastmod>
     <priority>1.0</priority>
   </url>
