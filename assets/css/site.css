@@ -801,6 +801,33 @@ img { max-width: 100%; display: block; }
   color: var(--muted);
 }
 
+.subscribe__side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.subscribe__note,
+.subscribe__contact {
+  margin: 0;
+  max-width: 300px;
+  font-family: var(--font-ui);
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.subscribe__contact a {
+  color: var(--accent);
+  border-bottom: 1px solid transparent;
+}
+
+.subscribe__contact a:hover {
+  border-bottom-color: currentColor;
+}
+
 .subscribe__form {
   display: flex;
   gap: 10px;
@@ -828,6 +855,15 @@ img { max-width: 100%; display: block; }
     flex-direction: column;
     align-items: stretch;
     padding: 28px;
+  }
+
+  .subscribe__side {
+    align-items: stretch;
+  }
+
+  .subscribe__note,
+  .subscribe__contact {
+    max-width: none;
   }
 
   .subscribe__form {
