@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog — the Extremum Black universe</title>
+  <meta name="description" content="Short notes on the book, neural networks and the times we live in.">
+  <meta name="author" content="Arti Marti">
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-500-normal-7.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/lora-400-normal-45.woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/fonts.css?v=1794037703">
+  <link rel="stylesheet" href="/assets/css/site.css?v=1797535231">
+  <link rel="icon" href="/favicon.ico?v=1797532840" type="image/x-icon" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/assets/img/favicon-16.png?v=1797532840" type="image/png" sizes="16x16">
+  <link rel="icon" href="/assets/img/favicon-32.png?v=1797532840" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/img/favicon-48.png?v=1797532840" type="image/png" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon-96.png?v=1797532840" type="image/png" sizes="96x96">
+  <link rel="icon" href="/assets/img/favicon-120.png?v=1797532840" type="image/png" sizes="120x120">
+  <link rel="icon" href="/assets/img/favicon-192.png?v=1797532840" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=1797532840">
+  <link rel="manifest" href="/assets/img/site.webmanifest?v=1797532840">
+  <link rel="alternate" type="application/rss+xml" title="New chapters of Extremum Black" href="/en/feed.xml">
+  <meta name="theme-color" content="#f7f4ee">
+  <link rel="canonical" href="https://extremumblack.com/en/blog/">
+  <meta property="og:url" content="https://extremumblack.com/en/blog/">
+  <link rel="alternate" hreflang="ru" href="https://extremumblack.com/blog/">
+  <link rel="alternate" hreflang="en" href="https://extremumblack.com/en/blog/">
+  <link rel="alternate" hreflang="x-default" href="https://extremumblack.com/blog/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Extremum Black">
+  <meta property="og:title" content="Blog — the Extremum Black universe">
+  <meta property="og:description" content="Short notes on the book, neural networks and the times we live in.">
+  <meta property="og:image" content="https://extremumblack.com/assets/img/og-cover-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Blog — the Extremum Black universe">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Blog — the Extremum Black universe">
+  <meta name="twitter:description" content="Short notes on the book, neural networks and the times we live in.">
+  <meta name="twitter:image" content="https://extremumblack.com/assets/img/og-cover-en.png">
+  <meta name="twitter:image:alt" content="Blog — the Extremum Black universe">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://extremumblack.com/#author","name":"Arti Marti","url":"https://extremumblack.com/","jobTitle":"Writer","alternateName":"Арти Марти","sameAs":["https://t.me/extremumblack","https://vk.com/extremumblack","https://dzen.ru/extremumblack","https://boosty.to/extremumblack","https://web.max.ru/-81787988054035","https://author.today/u/extremumblack"]},{"@type":"WebSite","@id":"https://extremumblack.com/#website","url":"https://extremumblack.com/en/","name":"Extremum Black","inLanguage":"en","publisher":{"@id":"https://extremumblack.com/#author"}},{"@type":"BreadcrumbList","@id":"https://extremumblack.com/en/blog/#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":{"@id":"https://extremumblack.com/en/"}},{"@type":"ListItem","position":2,"name":"Blog","item":{"@id":"https://extremumblack.com/en/blog/"}}]}]}</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">window.EB_METRIKA_ID = "114786402";</script>
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114786402', 'ym');
+
+    ym(114786402, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+  <script src="/assets/js/utm.js?v=1796204721" defer></script>
+</head>
+<body>
+<header class="site-header" data-header>
+  <div class="container site-header__inner">
+    <a class="brand" href="/en/">
+      <span class="brand__name">Extremum Black</span>
+      <span class="brand__tag">a novel</span>
+    </a>
+    <nav class="nav">
+      <a class="nav-home " href="/en/">Home</a>
+      <a class="" href="/en/books/">Books</a>
+      <a class="" href="/en/gallery/">Gallery</a>
+      <a class="is-active" href="/en/blog/">Blog</a>
+      <span class="nav-social">
+        <a class="nav-social__link" href="https://t.me/extremumblack" target="_blank" rel="me noopener" aria-label="Telegram" title="Telegram">
+          <span class="social-icon social-icon--telegram" aria-hidden="true"></span>
+        </a>
+        <a class="nav-social__link" href="https://vk.com/extremumblack" target="_blank" rel="me noopener" aria-label="VK" title="VK">
+          <span class="social-icon social-icon--vk" aria-hidden="true"></span>
+        </a>
+      </span>
+      <a class="lang" href="/blog/">RU</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <div class="chapter-head">
+      <nav class="breadcrumbs" aria-label="Breadcrumbs">
+        <a href="/en/">Home</a>
+        <span>/</span>
+        <span>Blog</span>
+      </nav>
+      <div class="chapter-eyebrow">notes</div>
+      <h1 class="chapter-title">Blog</h1>
+      <p class="articles-lead">Short notes on the book, neural networks and the times we live in.</p>
+    </div>
+  </div>
+
+  <section class="section" style="border-top: none; padding-top: 16px;">
+    <div class="container">
+      <div class="blog-list">
+        <a class="blog-card" href="/en/blog/poslednyaya-programma/">
+          <div class="blog-card__media">
+            <img src="/assets/img/blog/poslednyaya-programma_thumb.jpg"
+                 srcset="/assets/img/blog/poslednyaya-programma_thumb.jpg 720w, /assets/img/blog/poslednyaya-programma.jpg 1022w"
+                 sizes="(max-width: 860px) 100vw, 1072px"
+                 width="1022" height="599"
+                 alt="A glowing PHP sign assembled from the dots and lines of a neural network" loading="lazy" decoding="async">
+          </div>
+          <div class="blog-card__body">
+            <div class="blog-card__top">
+              <span class="spoiler-badge">AI</span>
+              <span class="article-card__date">17 December 2026</span>
+            </div>
+            <h2 class="blog-card__title">The Last Program Written by Hand</h2>
+            <p class="blog-card__text">I remember clearly the last service I wrote by hand. No AI, no Copilot, no chat, no agents.</p>
+            <span class="article-card__more">Read the post →</span>
+          </div>
+        </a>
+        <a class="blog-card" href="/en/blog/prekrasnoe-vremya/">
+          <div class="blog-card__media">
+            <img src="/assets/img/blog/prekrasnoe-vremya_thumb.jpg"
+                 srcset="/assets/img/blog/prekrasnoe-vremya_thumb.jpg 720w, /assets/img/blog/prekrasnoe-vremya.jpg 1140w"
+                 sizes="(max-width: 860px) 100vw, 1072px"
+                 width="1140" height="250"
+                 alt="A panorama of a violet sunset above the city with a black point" loading="lazy" decoding="async">
+          </div>
+          <div class="blog-card__body">
+            <div class="blog-card__top">
+              <span class="spoiler-badge">neural slop</span>
+              <span class="article-card__date">12 December 2026</span>
+            </div>
+            <h2 class="blog-card__title">A Wonderful Time</h2>
+            <p class="blog-card__text">A wonderful time is coming: a neural network writes books, a neural network writes reviews of them, a neural-network editor writes the blurbs.</p>
+            <span class="article-card__more">Read the post →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="scroll-nav no-print" data-scroll-nav hidden>
+  <button class="scroll-nav__btn" type="button" data-scroll="top" aria-label="Back to top" title="Back to top">↑</button>
+  <button class="scroll-nav__btn" type="button" data-scroll="bottom" aria-label="To the end of the page" title="To the end of the page">↓</button>
+</div>
+<footer class="site-footer no-print">
+  <div class="container site-footer__inner">
+    <span>© 2026 Arti Marti. Author&#039;s site.</span>
+    <span>
+      <a href="/en/books/">All books</a>
+      · <a href="/en/blog/">Blog</a>
+      · <a href="/en/privacy/">Privacy</a>
+      · <a href="/blog/">Русский</a>
+    </span>
+  </div>
+  <div class="container site-footer__social">
+    <a href="https://t.me/extremumblack" target="_blank" rel="me noopener" aria-label="Telegram" title="Telegram">
+      <span class="social-icon social-icon--telegram" aria-hidden="true"></span>
+      <span class="visually-hidden">Telegram</span>
+    </a>
+    <a href="https://vk.com/extremumblack" target="_blank" rel="me noopener" aria-label="VK" title="VK">
+      <span class="social-icon social-icon--vk" aria-hidden="true"></span>
+      <span class="visually-hidden">VK</span>
+    </a>
+    <a href="https://dzen.ru/extremumblack" target="_blank" rel="me noopener" aria-label="Дзен" title="Дзен">
+      <span class="social-icon social-icon--dzen" aria-hidden="true"></span>
+      <span class="visually-hidden">Дзен</span>
+    </a>
+    <a href="https://boosty.to/extremumblack" target="_blank" rel="me noopener" aria-label="Boosty" title="Boosty">
+      <span class="social-icon social-icon--boosty" aria-hidden="true"></span>
+      <span class="visually-hidden">Boosty</span>
+    </a>
+    <a href="https://web.max.ru/-81787988054035" target="_blank" rel="me noopener" aria-label="MAX" title="MAX">
+      <span class="social-icon social-icon--max" aria-hidden="true"></span>
+      <span class="visually-hidden">MAX</span>
+    </a>
+    <a href="https://author.today/u/extremumblack" target="_blank" rel="me noopener" aria-label="Author.Today" title="Author.Today">
+      <span>Author.Today</span>
+    </a>
+  </div>
+  <noscript>
+    <div><img src="https://mc.yandex.ru/watch/114786402" style="position:absolute; left:-9999px;" alt=""></div>
+  </noscript>
+</footer>
+<script src="/assets/js/site.js?v=1796282573"></script>
+</body>
+</html>

@@ -5,7 +5,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/"/>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -13,7 +13,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/"/>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -21,7 +21,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/books/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/books/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/books/"/>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -29,7 +29,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/books/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/books/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/books/"/>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -37,7 +37,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/books/extremum-black/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/books/extremum-black/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/books/extremum-black/"/>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -45,7 +45,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/books/extremum-black/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/books/extremum-black/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/books/extremum-black/"/>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -53,6 +53,126 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/gallery/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/gallery/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/gallery/"/>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/covers/book_cover_1.jpg</image:loc>
+      <image:title>Без названия</image:title>
+      <image:caption>Чистая обложка: без имени, без названия, только свет и колонна.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/covers/book_cover_2.jpg</image:loc>
+      <image:title>Тёмный вариант</image:title>
+      <image:caption>Так комната выглядит, если погасить свет и оставить только окна.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/covers/book_cover_3.jpg</image:loc>
+      <image:title>Офис днём</image:title>
+      <image:caption>Обычный офис. Точка на колонне видна только на свету.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/covers/book_cover_4.jpg</image:loc>
+      <image:title>Аниме-вариант</image:title>
+      <image:caption>Та же сцена, нарисованная. Точка остаётся точкой в любом стиле.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/covers/book_cover_5.jpg</image:loc>
+      <image:title>Закат</image:title>
+      <image:caption>Тот же кадр на закате: колонна держит свет, фикус — тень.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/covers/book_cover_6.jpg</image:loc>
+      <image:title>Чёрно-белый</image:title>
+      <image:caption>Цвет ушёл, остались свет, тень и дождь за стеклом.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/covers/book_cover_7.jpg</image:loc>
+      <image:title>Ночь</image:title>
+      <image:caption>За окном ночной город, в комнате — только свет на колонне.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/covers/book_cover_8.jpg</image:loc>
+      <image:title>День</image:title>
+      <image:caption>Днём всё простое: колонна, окна, дерево в кадке.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/covers/book_cover_9.jpg</image:loc>
+      <image:title>Старый бетон</image:title>
+      <image:caption>Бетон постарел, тумба потемнела, а дерево всё ещё зелёное.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/blackhole/black_hole_1.jpg</image:loc>
+      <image:title>Кольцо в темноте</image:title>
+      <image:caption>Тьма в середине и огонь по краю. Свет не выходит из кольца — он кружит вокруг пустоты.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/blackhole/black_hole_2.jpg</image:loc>
+      <image:title>Пылающий диск</image:title>
+      <image:caption>Диск развернулся в стороны, как два крыла. В центре — чёрный круг, в который смотрит всё.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/blackhole/black_hole_3.jpg</image:loc>
+      <image:title>Свет вокруг</image:title>
+      <image:caption>Кольцо сжалось вокруг дыры. Чем ярче оно светит, тем меньше остаётся видно.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/blackhole/black_hole_4.jpg</image:loc>
+      <image:title>Тихое кольцо</image:title>
+      <image:caption>Размытый ореол, будто смотришь сквозь дым. Дыра не кричит — она просто есть.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/blackhole/black_hole_5.jpg</image:loc>
+      <image:title>Край диска</image:title>
+      <image:caption>Чёткая граница между светом и ничем. За ней не видно ничего, и это видно.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero_and_plant/hero_and_plant_1.jpg</image:loc>
+      <image:title>Ночная улица</image:title>
+      <image:caption>Он идёт, и дерево идёт с ним. Город смотрит вслед.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero_and_plant/hero_and_plant_2.jpg</image:loc>
+      <image:title>Неоновый квартал</image:title>
+      <image:caption>Вывески горят на мокром асфальте, а он проносит своё дерево мимо.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero_and_plant/hero_and_plant_3.jpg</image:loc>
+      <image:title>Броня</image:title>
+      <image:caption>Даже в броне он держит растение бережнее, чем оружие.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero_and_plant/hero_and_plant_4.jpg</image:loc>
+      <image:title>Дождь</image:title>
+      <image:caption>В чёрно-белом городе единственное, что остаётся зелёным, — листья в кадке.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero_and_plant/hero_and_plant_5.jpg</image:loc>
+      <image:title>Стеклянный квартал</image:title>
+      <image:caption>Он идёт по мокрому тротуару среди стекла и света, а дерево выше него.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero_and_plant/hero_and_plant_6.jpg</image:loc>
+      <image:title>Узкая улица</image:title>
+      <image:caption>Тихий переулок, тёплые фонари и дерево, которое не помещается в кадр.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero_and_plant/hero_and_plant_7.jpg</image:loc>
+      <image:title>Старый город</image:title>
+      <image:caption>Брусчатка блестит от дождя, и горшок в его руке — как единственный зелёный фонарь.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero_and_plant/hero_and_plant_8.jpg</image:loc>
+      <image:title>Двор</image:title>
+      <image:caption>Дом с балконами, фонари и мокрая дорога. Он несёт фикус домой.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero_and_plant/hero_and_plant_9.jpg</image:loc>
+      <image:title>Пар и неон</image:title>
+      <image:caption>В переулке пар поднимается над асфальтом, а он проходит сквозь него с растением.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero_and_plant/hero_and_plant_10.jpg</image:loc>
+      <image:title>Тёмная улица</image:title>
+      <image:caption>Старые окна, голые ветви и одно живое дерево в горшке.</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_2.jpg</image:loc>
       <image:title>Точка под водой</image:title>
@@ -99,6 +219,191 @@
       <image:caption>Облака идут ниже точки. Точка не двигается.</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_11.jpg</image:loc>
+      <image:title>Деревня у моря</image:title>
+      <image:caption>Дом у моря, лимоны над головой и точка, которую видно только отсюда.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_12.jpg</image:loc>
+      <image:title>Дворик с колокольней</image:title>
+      <image:caption>Тесный дворик, колокольня и небо, в котором есть лишняя деталь.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_13.jpg</image:loc>
+      <image:title>Сад под куполом</image:title>
+      <image:caption>Под стеклом тепло, как в оранжерее. Точка не греет и не остывает.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_14.jpg</image:loc>
+      <image:title>Карусель и колесо</image:title>
+      <image:caption>Музыка, огни и колесо. Точка висит над праздником, как над пустым полем.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_15.jpg</image:loc>
+      <image:title>Балконы в цветах</image:title>
+      <image:caption>Бельё, цветы и балконы. Небо над ними кажется почти чистым.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_16.jpg</image:loc>
+      <image:title>Колесо обозрения</image:title>
+      <image:caption>С высоты видно дальше. Точка всё равно остаётся точкой.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_17.jpg</image:loc>
+      <image:title>Улица в флажках</image:title>
+      <image:caption>Флажки над улицей, солнце в окнах и чёрная точка в просвете неба.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_18.jpg</image:loc>
+      <image:title>Стеклянный купол</image:title>
+      <image:caption>Свет проходит сквозь стекло цветными пятнами. Точка не пропускает ничего.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_19.jpg</image:loc>
+      <image:title>Купол цирка</image:title>
+      <image:caption>Огни и полосы сходятся к центру, где висит что-то лишнее.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_20.jpg</image:loc>
+      <image:title>Луг в солнечный день</image:title>
+      <image:caption>Цветы, пчёлы и солнце. Чёрный шар лежит среди травы, как упавшее семя.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_21.jpg</image:loc>
+      <image:title>Станция метро</image:title>
+      <image:caption>Пустая платформа, длинный коридор и точка, которая не отражается в плитке.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_22.jpg</image:loc>
+      <image:title>Небо в колодце двора</image:title>
+      <image:caption>Двор вырезает из неба восьмиугольник. Точка в нём одна.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_23.jpg</image:loc>
+      <image:title>Фонарь и небо</image:title>
+      <image:caption>Фонарь зажигают вечером. Точка горит всегда.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_24.jpg</image:loc>
+      <image:title>Башня и птицы</image:title>
+      <image:caption>Птицы летят по кругу. Точка не двигается.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_25.jpg</image:loc>
+      <image:title>Белый город над морем</image:title>
+      <image:caption>Город спускается к воде. Точка висит выше крыш.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_26.jpg</image:loc>
+      <image:title>Арка в старом городе</image:title>
+      <image:caption>Арка ведёт дальше, а небо над ней всё то же.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/lookup/lookup_1.jpg</image:loc>
+      <image:title>Взгляд вверх</image:title>
+      <image:caption>Он поднял голову первым. Остальные ещё смотрели под ноги.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/lookup/lookup_2.jpg</image:loc>
+      <image:title>Под цветным куполом</image:title>
+      <image:caption>Цветное стекло над головой и чёрная точка в самом центре.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/lookup/lookup_3.jpg</image:loc>
+      <image:title>Ночная улица</image:title>
+      <image:caption>Вывески горят, лужи отражают свет, а точка не отражается ни в чём.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/lookup/lookup_4.jpg</image:loc>
+      <image:title>Праздник в сумерках</image:title>
+      <image:caption>Огни праздника горят, и точка над ними кажется ещё чернее.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/lookup/lookup_5.jpg</image:loc>
+      <image:title>У моря</image:title>
+      <image:caption>Море, цветы и небо. Он смотрит только на точку.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/lookup/lookup_6.jpg</image:loc>
+      <image:title>Перед горами</image:title>
+      <image:caption>Горы стоят дольше людей. Точка — дольше гор.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero/hero_and_dot_extremumblack_1.jpg</image:loc>
+      <image:title>Герой</image:title>
+      <image:caption>Он поднимает голову — и город остаётся внизу.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero/hero_and_dot_extremumblack_2.jpg</image:loc>
+      <image:title>Взгляд в сумерках</image:title>
+      <image:caption>Свет ещё держится, но точка уже видна.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero/hero_and_dot_extremumblack_3.jpg</image:loc>
+      <image:title>Над вечерней улицей</image:title>
+      <image:caption>Улица живёт своей жизнью, он — своей.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero/hero_and_dot_extremumblack_4.jpg</image:loc>
+      <image:title>Перед закатом</image:title>
+      <image:caption>Точка не двигается. Он тоже.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero/hero_and_dot_extremumblack_5.jpg</image:loc>
+      <image:title>Неоновое небо</image:title>
+      <image:caption>Неон красит стены, но не точку.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero/hero_and_dot_extremumblack_6.jpg</image:loc>
+      <image:title>Сумеречное небо</image:title>
+      <image:caption>Темнеет раньше, чем он опускает взгляд.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero/hero_and_dot_extremumblack_7.jpg</image:loc>
+      <image:title>Янтарный атриум</image:title>
+      <image:caption>Тёплый свет сверху — и чёрная точка в нём.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero/hero_and_dot_extremumblack_8.jpg</image:loc>
+      <image:title>Ночной неон</image:title>
+      <image:caption>Вывески горят, точка — нет.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/horizontal/horizontal_extremumblack_1.jpg</image:loc>
+      <image:title>Горы и сосны</image:title>
+      <image:caption>Широкий кадр: небо, скалы, лес и точка над ними.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/horizontal/horizontal_extremumblack_2.jpg</image:loc>
+      <image:title>Синий час</image:title>
+      <image:caption>Город уходит в синий час, точка остаётся на месте.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/horizontal/horizontal_extremumblack_3.jpg</image:loc>
+      <image:title>Лиловые сумерки</image:title>
+      <image:caption>Огни домов и лиловое небо над ними.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/horizontal/horizontal_extremumblack_4.jpg</image:loc>
+      <image:title>Дневное небо</image:title>
+      <image:caption>Облака идут мимо, точка не движется.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/horizontal/horizontal_extremumblack_5.jpg</image:loc>
+      <image:title>Закатные облака</image:title>
+      <image:caption>Небо горит, точка остаётся чёрной.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/horizontal/horizontal_extremumblack_6.jpg</image:loc>
+      <image:title>Оранжевый закат</image:title>
+      <image:caption>Последний свет ложится на дома.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/horizontal/horizontal_extremumblack_7.jpg</image:loc>
+      <image:title>Фиолетовый закат</image:title>
+      <image:caption>Вечер собирается над крышами.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://extremumblack.com/assets/img/chapters/chapter-1.jpg</image:loc>
       <image:title>След на колонне</image:title>
       <image:caption>Офис веб-студии: белая колонна среди рабочих столов, у её основания на полу кровь</image:caption>
@@ -113,7 +418,12 @@
       <image:title>Дно</image:title>
       <image:caption>Огромная круглая воронка в рыжей земле, обрывы со снегом и лес по краю</image:caption>
     </image:image>
-    <lastmod>2026-12-05</lastmod>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/chapters/chapter-4.jpg</image:loc>
+      <image:title>Окна</image:title>
+      <image:caption>Ночной жилой дом со светящимися окнами под звёздным небом, дорожка и газон перед ним</image:caption>
+    </image:image>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -121,6 +431,126 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/gallery/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/gallery/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/gallery/"/>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/covers/book_cover_1.jpg</image:loc>
+      <image:title>Without the Title</image:title>
+      <image:caption>A clean cover: no name, no title, only the light and the column.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/covers/book_cover_2.jpg</image:loc>
+      <image:title>The Dark Variant</image:title>
+      <image:caption>This is the room with the lights off and only the windows left.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/covers/book_cover_3.jpg</image:loc>
+      <image:title>The Office by Day</image:title>
+      <image:caption>An ordinary office. The point on the column is visible only in the light.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/covers/book_cover_4.jpg</image:loc>
+      <image:title>The Anime Variant</image:title>
+      <image:caption>The same scene, drawn. The point stays a point in any style.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/covers/book_cover_5.jpg</image:loc>
+      <image:title>Sunset</image:title>
+      <image:caption>The same frame at sunset: the column holds the light, the ficus holds the shadow.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/covers/book_cover_6.jpg</image:loc>
+      <image:title>Black and White</image:title>
+      <image:caption>The colour is gone; light, shadow and rain behind the glass remain.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/covers/book_cover_7.jpg</image:loc>
+      <image:title>Night</image:title>
+      <image:caption>The night city outside, and inside only the light on the column.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/covers/book_cover_8.jpg</image:loc>
+      <image:title>Day</image:title>
+      <image:caption>By day everything is simple: the column, the windows, the tree in its pot.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/covers/book_cover_9.jpg</image:loc>
+      <image:title>Old Concrete</image:title>
+      <image:caption>The concrete has aged, the cabinet has darkened, and the tree is still green.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/blackhole/black_hole_1.jpg</image:loc>
+      <image:title>The Ring in the Dark</image:title>
+      <image:caption>Darkness in the middle and fire along the edge. The light does not leave the ring — it circles the void.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/blackhole/black_hole_2.jpg</image:loc>
+      <image:title>The Burning Disk</image:title>
+      <image:caption>The disk has opened to both sides like two wings. At the centre is a black circle that everything looks into.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/blackhole/black_hole_3.jpg</image:loc>
+      <image:title>The Light Around</image:title>
+      <image:caption>The ring has closed in around the hole. The brighter it shines, the less remains visible.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/blackhole/black_hole_4.jpg</image:loc>
+      <image:title>A Quiet Ring</image:title>
+      <image:caption>A blurred halo, as if seen through smoke. The hole does not shout — it simply is.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/blackhole/black_hole_5.jpg</image:loc>
+      <image:title>The Edge of the Disk</image:title>
+      <image:caption>A sharp border between light and nothing. Beyond it nothing is visible, and that is visible.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero_and_plant/hero_and_plant_1.jpg</image:loc>
+      <image:title>Night Street</image:title>
+      <image:caption>He walks, and the tree walks with him. The city watches him go.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero_and_plant/hero_and_plant_2.jpg</image:loc>
+      <image:title>Neon Quarter</image:title>
+      <image:caption>The signs burn on the wet asphalt while he carries his tree past them.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero_and_plant/hero_and_plant_3.jpg</image:loc>
+      <image:title>The Armour</image:title>
+      <image:caption>Even in armour he holds the plant more carefully than a weapon.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero_and_plant/hero_and_plant_4.jpg</image:loc>
+      <image:title>Rain</image:title>
+      <image:caption>In a black-and-white city the only thing that stays green is the leaves in the pot.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero_and_plant/hero_and_plant_5.jpg</image:loc>
+      <image:title>The Glass Quarter</image:title>
+      <image:caption>He walks along a wet pavement among glass and light, and the tree is taller than he is.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero_and_plant/hero_and_plant_6.jpg</image:loc>
+      <image:title>The Narrow Street</image:title>
+      <image:caption>A quiet lane, warm lamps and a tree that does not fit into the frame.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero_and_plant/hero_and_plant_7.jpg</image:loc>
+      <image:title>The Old Town</image:title>
+      <image:caption>The cobblestones glisten with rain, and the pot in his hand is like the only green lantern.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero_and_plant/hero_and_plant_8.jpg</image:loc>
+      <image:title>The Courtyard</image:title>
+      <image:caption>A block with balconies, street lamps and a wet road. He is carrying the ficus home.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero_and_plant/hero_and_plant_9.jpg</image:loc>
+      <image:title>Steam and Neon</image:title>
+      <image:caption>In the alley steam rises above the asphalt, and he passes through it with the plant.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero_and_plant/hero_and_plant_10.jpg</image:loc>
+      <image:title>The Dark Street</image:title>
+      <image:caption>Old windows, bare branches and one living tree in a pot.</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_2.jpg</image:loc>
       <image:title>The Point Under Water</image:title>
@@ -167,6 +597,191 @@
       <image:caption>The clouds pass below the point. The point does not move.</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_11.jpg</image:loc>
+      <image:title>The Village by the Sea</image:title>
+      <image:caption>A house by the sea, lemons overhead and a point you can only see from here.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_12.jpg</image:loc>
+      <image:title>The Courtyard with a Bell Tower</image:title>
+      <image:caption>A narrow courtyard, a bell tower and a sky with one extra detail.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_13.jpg</image:loc>
+      <image:title>The Garden Under the Dome</image:title>
+      <image:caption>Under the glass it is warm, like a greenhouse. The point neither warms nor cools.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_14.jpg</image:loc>
+      <image:title>The Carousel and the Wheel</image:title>
+      <image:caption>Music, lights and a wheel. The point hangs over the fair as if over an empty field.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_15.jpg</image:loc>
+      <image:title>Balconies in Flowers</image:title>
+      <image:caption>Laundry, flowers and balconies. The sky above them seems almost clear.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_16.jpg</image:loc>
+      <image:title>The Ferris Wheel</image:title>
+      <image:caption>From a height you see farther. The point still stays a point.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_17.jpg</image:loc>
+      <image:title>The Street with Flags</image:title>
+      <image:caption>Flags over the street, sun in the windows and a black point in the gap of sky.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_18.jpg</image:loc>
+      <image:title>The Glass Dome</image:title>
+      <image:caption>Light passes through the glass in coloured patches. The point lets nothing through.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_19.jpg</image:loc>
+      <image:title>The Circus Dome</image:title>
+      <image:caption>Lights and stripes converge on the centre, where something extra hangs.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_20.jpg</image:loc>
+      <image:title>Meadow on a Sunny Day</image:title>
+      <image:caption>Flowers, bees and sun. The black sphere lies in the grass like a fallen seed.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_21.jpg</image:loc>
+      <image:title>The Metro Station</image:title>
+      <image:caption>An empty platform, a long corridor and a point that casts no reflection in the tiles.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_22.jpg</image:loc>
+      <image:title>Sky in a Courtyard Well</image:title>
+      <image:caption>The courtyard cuts an octagon out of the sky. There is one point in it.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_23.jpg</image:loc>
+      <image:title>The Lamp and the Sky</image:title>
+      <image:caption>The lamp is lit in the evening. The point burns always.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_24.jpg</image:loc>
+      <image:title>The Tower and the Birds</image:title>
+      <image:caption>The birds circle. The point does not move.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_25.jpg</image:loc>
+      <image:title>The White Town Above the Sea</image:title>
+      <image:caption>The town descends to the water. The point hangs above the roofs.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/wallpapers/extremumblack_wallpaper_26.jpg</image:loc>
+      <image:title>The Arch in the Old Town</image:title>
+      <image:caption>The arch leads on, and the sky above it is the same.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/lookup/lookup_1.jpg</image:loc>
+      <image:title>Looking Up</image:title>
+      <image:caption>He raised his head first. The others were still looking at their feet.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/lookup/lookup_2.jpg</image:loc>
+      <image:title>Under the Coloured Dome</image:title>
+      <image:caption>Coloured glass overhead and a black point right in the centre.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/lookup/lookup_3.jpg</image:loc>
+      <image:title>The Night Street</image:title>
+      <image:caption>The signs glow, puddles reflect the light, and the point reflects in nothing.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/lookup/lookup_4.jpg</image:loc>
+      <image:title>The Fair at Dusk</image:title>
+      <image:caption>The fair lights burn, and the point above them looks even blacker.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/lookup/lookup_5.jpg</image:loc>
+      <image:title>By the Sea</image:title>
+      <image:caption>Sea, flowers and sky. He looks only at the point.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/lookup/lookup_6.jpg</image:loc>
+      <image:title>Before the Mountains</image:title>
+      <image:caption>Mountains outlast people. The point outlasts the mountains.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero/hero_and_dot_extremumblack_1.jpg</image:loc>
+      <image:title>The Hero</image:title>
+      <image:caption>He raises his head, and the city stays below.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero/hero_and_dot_extremumblack_2.jpg</image:loc>
+      <image:title>A Look at Dusk</image:title>
+      <image:caption>The light still holds, but the point is already visible.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero/hero_and_dot_extremumblack_3.jpg</image:loc>
+      <image:title>Above the Evening Street</image:title>
+      <image:caption>The street lives its own life, he lives his.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero/hero_and_dot_extremumblack_4.jpg</image:loc>
+      <image:title>Before Sunset</image:title>
+      <image:caption>The point does not move. Neither does he.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero/hero_and_dot_extremumblack_5.jpg</image:loc>
+      <image:title>The Neon Sky</image:title>
+      <image:caption>The neon colours the walls, but not the point.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero/hero_and_dot_extremumblack_6.jpg</image:loc>
+      <image:title>The Twilight Sky</image:title>
+      <image:caption>It grows dark before he lowers his eyes.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero/hero_and_dot_extremumblack_7.jpg</image:loc>
+      <image:title>The Amber Atrium</image:title>
+      <image:caption>Warm light from above, and a black point inside it.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/hero/hero_and_dot_extremumblack_8.jpg</image:loc>
+      <image:title>Night Neon</image:title>
+      <image:caption>The signs burn, the point does not.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/horizontal/horizontal_extremumblack_1.jpg</image:loc>
+      <image:title>Mountains and Pines</image:title>
+      <image:caption>A wide frame: sky, cliffs, forest and the point above them.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/horizontal/horizontal_extremumblack_2.jpg</image:loc>
+      <image:title>The Blue Hour</image:title>
+      <image:caption>The city slips into the blue hour, the point stays put.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/horizontal/horizontal_extremumblack_3.jpg</image:loc>
+      <image:title>Violet Twilight</image:title>
+      <image:caption>Lights of the houses and a violet sky above them.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/horizontal/horizontal_extremumblack_4.jpg</image:loc>
+      <image:title>The Daytime Sky</image:title>
+      <image:caption>The clouds pass by, the point does not move.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/horizontal/horizontal_extremumblack_5.jpg</image:loc>
+      <image:title>Sunset Clouds</image:title>
+      <image:caption>The sky burns, the point stays black.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/horizontal/horizontal_extremumblack_6.jpg</image:loc>
+      <image:title>The Orange Sunset</image:title>
+      <image:caption>The last light settles on the houses.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/horizontal/horizontal_extremumblack_7.jpg</image:loc>
+      <image:title>The Violet Sunset</image:title>
+      <image:caption>Evening gathers above the roofs.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://extremumblack.com/assets/img/chapters/chapter-1.jpg</image:loc>
       <image:title>The Mark on the Column</image:title>
       <image:caption>A web studio office: a white column among desks, blood on the floor at its base</image:caption>
@@ -181,15 +796,36 @@
       <image:title>The Lakebed</image:title>
       <image:caption>A huge round crater in red-brown earth, snowy ledges and forest along the rim</image:caption>
     </image:image>
-    <lastmod>2026-12-05</lastmod>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/chapters/chapter-4.jpg</image:loc>
+      <image:title>The Windows</image:title>
+      <image:caption>A residential block at night with lit windows under a starry sky, a path and a lawn in front</image:caption>
+    </image:image>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://extremumblack.com/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/blog/"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://extremumblack.com/en/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/blog/"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://extremumblack.com/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/privacy/"/>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
@@ -197,8 +833,60 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/privacy/"/>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://extremumblack.com/blog/poslednyaya-programma/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/blog/poslednyaya-programma/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/blog/poslednyaya-programma/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/blog/poslednyaya-programma/"/>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/blog/poslednyaya-programma.jpg</image:loc>
+      <image:title>PHP из нейросети</image:title>
+      <image:caption>Светящаяся надпись PHP, собранная из точек и линий нейросети</image:caption>
+    </image:image>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://extremumblack.com/en/blog/poslednyaya-programma/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/blog/poslednyaya-programma/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/blog/poslednyaya-programma/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/blog/poslednyaya-programma/"/>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/blog/poslednyaya-programma.jpg</image:loc>
+      <image:title>PHP Made of a Neural Network</image:title>
+      <image:caption>A glowing PHP sign assembled from the dots and lines of a neural network</image:caption>
+    </image:image>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://extremumblack.com/blog/prekrasnoe-vremya/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/blog/prekrasnoe-vremya/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/blog/prekrasnoe-vremya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/blog/prekrasnoe-vremya/"/>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/blog/prekrasnoe-vremya.jpg</image:loc>
+      <image:title>Точка на закате</image:title>
+      <image:caption>Панорама фиолетового заката над городом с чёрной точкой</image:caption>
+    </image:image>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://extremumblack.com/en/blog/prekrasnoe-vremya/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/blog/prekrasnoe-vremya/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://extremumblack.com/en/blog/prekrasnoe-vremya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/blog/prekrasnoe-vremya/"/>
+    <image:image>
+      <image:loc>https://extremumblack.com/assets/img/blog/prekrasnoe-vremya.jpg</image:loc>
+      <image:title>The Point at Sunset</image:title>
+      <image:caption>A panorama of a violet sunset above the city with a black point</image:caption>
+    </image:image>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://extremumblack.com/books/extremum-black/read/1/</loc>
@@ -235,5 +923,40 @@
     </image:image>
     <lastmod>2026-12-03</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://extremumblack.com/articles/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/articles/"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://extremumblack.com/articles/history/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/articles/history/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/articles/history/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://extremumblack.com/articles/characters/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/articles/characters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/articles/characters/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://extremumblack.com/articles/universe/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/articles/universe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/articles/universe/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://extremumblack.com/articles/easter-eggs/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/articles/easter-eggs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/articles/easter-eggs/"/>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
   </url>
 </urlset>

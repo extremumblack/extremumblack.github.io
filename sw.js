@@ -4,10 +4,10 @@
    shell URLs are injected at build time.
    ============================================================ */
 
-const VERSION = '735ba68d91';
+const VERSION = '1955af1ae4';
 const CACHE_PREFIX = 'sfera-';
 const CACHE = CACHE_PREFIX + VERSION;
-const PRECACHE = ["/","/en/","/books/","/en/books/","/books/extremum-black/","/en/books/extremum-black/","/gallery/","/en/gallery/","/privacy/","/en/privacy/","/assets/css/site.css","/assets/js/site.js","/assets/js/gallery.js","/assets/js/utm.js","/assets/img/favicon.ico","/assets/img/apple-touch-icon.png","/assets/img/site.webmanifest","/books/extremum-black/read/1/","/books/extremum-black/read/2/","/books/extremum-black/read/3/"];
+const PRECACHE = ["/","/en/","/books/","/en/books/","/books/extremum-black/","/en/books/extremum-black/","/gallery/","/en/gallery/","/blog/","/en/blog/","/privacy/","/en/privacy/","/assets/css/site.css","/assets/js/site.js","/assets/js/gallery.js","/assets/js/utm.js","/assets/img/favicon.ico","/assets/img/apple-touch-icon.png","/assets/img/site.webmanifest","/articles/","/articles/history/","/articles/characters/","/articles/universe/","/articles/easter-eggs/","/blog/poslednyaya-programma/","/en/blog/poslednyaya-programma/","/blog/prekrasnoe-vremya/","/en/blog/prekrasnoe-vremya/","/books/extremum-black/read/1/","/books/extremum-black/read/2/","/books/extremum-black/read/3/"];
 
 /** Cache keys never include the ?v= query string. */
 function cacheKey(request) {
