@@ -924,39 +924,4 @@
     <lastmod>2026-12-03</lastmod>
     <priority>1.0</priority>
   </url>
-  <url>
-    <loc>https://extremumblack.com/articles/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/articles/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/articles/"/>
-    <lastmod>2026-12-19</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://extremumblack.com/articles/history/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/articles/history/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/articles/history/"/>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://extremumblack.com/articles/characters/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/articles/characters/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/articles/characters/"/>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://extremumblack.com/articles/universe/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/articles/universe/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/articles/universe/"/>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://extremumblack.com/articles/easter-eggs/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://extremumblack.com/articles/easter-eggs/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://extremumblack.com/articles/easter-eggs/"/>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
 </urlset>
